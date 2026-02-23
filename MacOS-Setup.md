@@ -17,9 +17,9 @@ Download GLAD files
 https://glad.dav1d.de/
 
 Choose:
-Language: C/C++
-API: OpenGL
-Version: 4.1 (since macOS max is 4.1)
-Profile: Core
+* Language: C/C++
+* API: OpenGL
+* Version: 4.1 (since macOS max is 4.1)
+* Profile: Core
 
 Put inside the project
